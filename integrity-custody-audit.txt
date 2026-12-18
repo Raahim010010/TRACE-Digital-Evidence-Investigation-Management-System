@@ -1,0 +1,16 @@
+Card Name: Integrity, Custody and Audit
+
+Description:
+
+Sprint goal: deliver TRACE's core accountability and integrity capabilities.
+
+
+Sprint Execution Checklist
+
+1.Confirm sprint goal and selected backlog items.
+
+2.Implement SHA-256 registration and re-verification.
+
+3.Implement chain-of-custody event history.
+
+4.Implement audit logging/review and test protection/event ordering.
